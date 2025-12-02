@@ -4,10 +4,10 @@ A Rust CLI application for tracking Formula 1 races in real-time using the OpenF
 
 ## Features
 
-- 🏎️ Real-time race position updates every 60 seconds
-- 📊 Clean, formatted standings display
-- 🆓 Uses the free OpenF1 API (no API key required)
-- ⚡ Built with async Rust for efficient performance
+- Real-time race position updates every 60 seconds
+- Clean, formatted standings display
+- Uses the free OpenF1 API (no API key required)
+- Built with async Rust for efficient performance
 
 ## Prerequisites
 
